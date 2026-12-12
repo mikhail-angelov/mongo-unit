@@ -34,8 +34,8 @@
   "homepage": "https://github.com/mikhail-angelov/mongo-unit#readme",
   "dependencies": {
     "debug": "^4.4.3",
-    "mongodb": "^6.21.0",
-    "mongodb-memory-server": "^10.4.3",
+    "mongodb": "^7.10.0",
+    "mongodb-memory-server": "^12.0.0",
     "portfinder": "^1.0.38",
     "ps-node": "^0.1.6"
   },
@@ -43,7 +43,7 @@
     "chai": "^3.5.0",
     "co": "^4.6.0",
     "mocha": "^9.2.2",
-    "mongoose": "^6.13.11",
+    "mongoose": "^9.13.4",
     "prettier": "^1.19.1"
   }
 }
